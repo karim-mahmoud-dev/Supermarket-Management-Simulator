@@ -1,8 +1,0 @@
-===== SUPERMARKET RECEIPT =====
-Item                     Qty       Price     Subtotal
---------------------------------------------------------
-abu auf coffee           5         $30       $150
-milk                     3         $10       $30
---------------------------------------------------------
-GRAND TOTAL: $180
-Thank you for shopping with us!
