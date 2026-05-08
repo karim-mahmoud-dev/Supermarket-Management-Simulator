@@ -1,0 +1,3 @@
+# Ignore database and receipt files
+inventory.txt
+receipt.txt
